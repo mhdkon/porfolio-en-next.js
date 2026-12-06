@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowLeft, ExternalLink, Github } from "lucide-react";
+import { ArrowLeft, ExternalLink } from "lucide-react";
+import { IconoGithub } from "@/components/icons/Marcas";
 import { proyectos } from "@/lib/data";
 import { notFound } from "next/navigation";
 
@@ -79,7 +80,7 @@ export default function PaginaDetalleProyecto({
           rel="noopener noreferrer"
           className="boton secundario"
         >
-          <Github size={16} /> Repositorio
+          <IconoGithub size={16} /> Repositorio
         </a>
       </div>
     </section>
