@@ -1,3 +1,5 @@
+"use client";
+
 import { Mail } from "lucide-react";
 import { IconoGithub, IconoLinkedin } from "@/components/icons/Marcas";
 import { datosPersonales } from "@/lib/data";
