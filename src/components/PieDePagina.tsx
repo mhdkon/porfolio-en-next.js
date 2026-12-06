@@ -1,5 +1,3 @@
-"use client";
-
 import { Mail } from "lucide-react";
 import { IconoGithub, IconoLinkedin } from "@/components/icons/Marcas";
 import { datosPersonales } from "@/lib/data";
@@ -9,7 +7,7 @@ export default function PieDePagina() {
     <footer className="pie-de-pagina">
       <div className="contenedor interior-pie-de-pagina">
         <p>
-          © {new Date().getFullYear()} {datosPersonales.nombre}
+          © 2025 {datosPersonales.nombre}
         </p>
         <div className="redes-pie-de-pagina">
           <a
